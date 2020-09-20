@@ -17,8 +17,7 @@
 
 * Transaction DataGrid column definition
 ~~~ XAML
-<DataGrid x:Name="dgTransactions" Margin="7,9.4,7,46.2" RenderTransformOrigin="0.5,0.5" VerticalContentAlignment="Stretch" HorizontalContentAlignment="Stretch" ColumnHeaderHeight="40" FontFamily="Verdana" CanUserAddRows="False" CanUserSortColumns="False" AutoGenerateColumns="False" Grid.Row="1">
-            <DataGrid.Columns>
+<DataGrid.Columns>
                 <DataGridTextColumn Binding="{Binding DriverName}" ClipboardContentBinding="{x:Null}" CanUserSort="True" Header="Driver Name" IsReadOnly="True" FontFamily="Verdana"/>
                 <DataGridTextColumn Binding="{Binding OrderNumber}" ClipboardContentBinding="{x:Null}" FontFamily="Verdana" Header="Order Number" IsReadOnly="True"/>
                 <DataGridTextColumn Binding="{Binding Destination}" ClipboardContentBinding="{x:Null}" FontFamily="Verdana" Header="Destiation" IsReadOnly="True" Width="350"/>
